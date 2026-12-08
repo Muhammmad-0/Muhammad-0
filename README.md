@@ -1,10 +1,10 @@
 # 💫 Hi 👋, I'm Muhammad
 
-**A passionate Software Engineering Student 💻 | C & C++ Programmer | Aspiring Software Developer 🚀**
+**A passionate Software Engineering Student 💻 | C  C++ & Python Programmer | Aspiring Software Developer 🚀**
 
 📧 **Email Me:** *muhammad.softwareeng@gmail.com* for collaboration, project discussions, or just to connect. 😊
 
-* 🔭 **I'm currently working on:** Building C/C++ projects and improving my programming skills through hands-on development.
+* 🔭 **I'm currently working on:** Building C/C++/python  projects and improving my programming skills through hands-on development.
 * 🌱 **I'm currently learning:** Python, HTML, CSS, Git, GitHub, and Data Structures & Algorithms.
 * 👯 **I'm looking to collaborate on:** Beginner-friendly open-source projects and C/C++ applications.
 * 🤔 **I'm looking for help with:** Open-source contributions, software development best practices, and improving my coding skills.
