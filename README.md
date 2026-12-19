@@ -27,6 +27,9 @@
 
 ## 🌐 Socials:
  [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:boyb82672@gmail.com) 
+[![linkedin] (www.linkedin.com/in/
+muhammad-abdul-qayum-574548433)
+
 <!-- Snake Game Repo View -->
 
 <div align="center">
